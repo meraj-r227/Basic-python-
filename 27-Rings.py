@@ -113,4 +113,32 @@ elif val == "no":
 for  i  in  list1:
     print(i)
 else:
-    print("End  loop ")                               
+    print("End  loop ")
+
+
+### we  have  a  google  extension called  wappalyzer  that  is  used to viwe  information  about  how  a  website was  built ====>>>> 
+###  and  we  can  used  Python for it  =====>>>>>  Use  Nested  Loop  &  built  with  libriry  
+ 
+      
+import builtwith 
+info= builtwith.parse('https:\\your  websit')   
+
+for  name  in  info:
+    name =  names.replace("-","").title("")   
+    print(name)
+    for  val  in  info(names):
+        print(name+""+val)
+        
+        
+###  
+for  i  in  ('Iran','Persian '):
+    print(i)
+    
+for  i  in "iran ":
+    print(i)    
+
+        
+
+
+
+                              
