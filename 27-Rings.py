@@ -120,14 +120,14 @@ else:
 ###  and  we  can  used  Python for it  =====>>>>>  Use  Nested  Loop  &  built  with  libriry  
  
       
-import builtwith 
-info= builtwith.parse('https:\\your  websit')   
+# import builtwith 
+# info= builtwith.parse('https:\\your  websit')   
 
-for  name  in  info:
-    name =  names.replace("-","").title("")   
-    print(name)
-    for  val  in  info(names):
-        print(name+""+val)
+# for  name  in  info:
+#     name =  names.replace("-","").title("")   
+#     print(name)
+#     for  val  in  info(names):
+#         print(name+""+val)
         
         
 ###  
@@ -137,8 +137,47 @@ for  i  in  ('Iran','Persian '):
 for  i  in "iran ":
     print(i)    
 
+
+### loops  while  
+# while  1<10:
+#     print(Fore.CYAN+str("True"))
         
+mynum = 0  
+while  mynum<10:
+    print(Fore.CYAN+str("True"))
+    time.sleep(0.5)
+    mynum+=1   
+else :
+    print("End  while  ")
+    
+          
+
+#we  can use  while  for  making  Folder_Bomber  
+
+while 1<10: 
+    opt_list = """[1] hi 
+[2] hello 
+[3] Good  afternon     """
+
+    print(opt_list)
+    opt = input("Enter  your  number :")
+    if  opt == "1":
+        print(Fore.GREEN+str("hi"))
+        
+    elif opt  =="2":
+        print(Fore.GREEN+str("hello"))
+        
+    elif opt =="3":
+        print(Fore.GREEN+str("Good afternon"))  
+        
+    break             
 
 
-
-                              
+#while continue=====>>>>
+while  True : 
+    time.sleep(0.5)
+    print("coda")
+    print("uoda")
+    continue
+    print("BB")
+                                    
