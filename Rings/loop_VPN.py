@@ -3,7 +3,8 @@ import ipapi
 from colorama import Fore,Style,init
 import time  
 # counect  your  internet  
-# WE can  make  Terminal baner  
+# WE can  make  Terminal baner 
+
 BANNER = """ 
     █╗       ██████╗  ██████╗ ██████╗
     ██║     ██╔═══██╗██╔═══██╗██╔══██╗
@@ -22,6 +23,7 @@ BANNER = """
 """
 print(Fore.GREEN+str(BANNER))
 while True: 
+    print_banner()
     opt_list = """[1] hi 
 [2] hello 
 [3] Good  afternon     """
